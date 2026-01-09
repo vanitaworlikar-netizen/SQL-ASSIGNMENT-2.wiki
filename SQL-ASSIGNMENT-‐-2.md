@@ -13,6 +13,9 @@
     Display employees whose commission is NULL.
 <img width="643" height="385" alt="image" src="https://github.com/user-attachments/assets/95346c56-ed2c-4a2f-bf74-7489935184bf" />
 
+    Show employees with commission amount, replacing NULL with 0.
+<img width="642" height="385" alt="image" src="https://github.com/user-attachments/assets/5f51b040-4c07-4989-8f2c-9271f448cd48" />
+
 
 
 
