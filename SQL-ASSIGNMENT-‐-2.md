@@ -7,6 +7,10 @@
     Display employee names whose FIRST_NAME length > 6.
 <img width="642" height="388" alt="image" src="https://github.com/user-attachments/assets/7074b8ec-5681-4c62-a9dc-6fab230071cb" />
 
+    Show employee details with annual salary.
+<img width="646" height="385" alt="image" src="https://github.com/user-attachments/assets/aa07b2bc-460f-4e6d-a92b-e2252488e36a" />
+
+
 
 
     
