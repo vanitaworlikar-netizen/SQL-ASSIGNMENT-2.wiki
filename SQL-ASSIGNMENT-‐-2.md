@@ -10,6 +10,10 @@
     Show employee details with annual salary.
 <img width="646" height="385" alt="image" src="https://github.com/user-attachments/assets/aa07b2bc-460f-4e6d-a92b-e2252488e36a" />
 
+    Display employees whose commission is NULL.
+<img width="643" height="385" alt="image" src="https://github.com/user-attachments/assets/95346c56-ed2c-4a2f-bf74-7489935184bf" />
+
+
 
 
 
