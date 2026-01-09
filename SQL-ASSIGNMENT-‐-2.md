@@ -14,7 +14,16 @@
 <img width="643" height="385" alt="image" src="https://github.com/user-attachments/assets/95346c56-ed2c-4a2f-bf74-7489935184bf" />
 
     Show employees with commission amount, replacing NULL with 0.
-<img width="642" height="385" alt="image" src="https://github.com/user-attachments/assets/5f51b040-4c07-4989-8f2c-9271f448cd48" />
+<img width="642" height="385" alt="image" src="https://github.com/user-attac
+
+    Display employee email IDs with @sha-infotech.com appended.
+<img width="643" height="378" alt="image" src="https://github.com/user-attachments/assets/3320693d-2e85-45ee-9478-b9dd6c428629" />
+
+    Display employees hired in the year 2005.
+<img width="644" height="387" alt="image" src="https://github.com/user-attachments/assets/d8de19ca-679b-414c-8918-8e21fc985917" />
+
+
+
 
 
 
