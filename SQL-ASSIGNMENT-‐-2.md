@@ -22,6 +22,7 @@
     Display employees hired in the year 2005.
 <img width="644" height="387" alt="image" src="https://github.com/user-attachments/assets/d8de19ca-679b-414c-8918-8e21fc985917" />
 
+    Display employees with rounded salary to nearest hundred.
 
 
 
