@@ -46,6 +46,24 @@
   Find job-wise average salary.
 <img width="645" height="386" alt="image" src="https://github.com/user-attachments/assets/9cb446f5-00ef-4b40-9583-9d0b6976ed8d" />
 
+  Show departments where average salary > 8000.
+<img width="645" height="254" alt="image" src="https://github.com/user-attachments/assets/07aae957-b917-49df-9839-d0debae1bbd4" />
+
+  Display minimum and maximum salary for each job_id.
+<img width="641" height="386" alt="image" src="https://github.com/user-attachments/assets/3d78a05d-5d39-455b-a251-1390ca2d85b0" />
+
+  Display employees who earn more than the average salary.
+<img width="641" height="387" alt="image" src="https://github.com/user-attachments/assets/0b077e2f-ab07-4d4f-beb6-b7d00f4aae95" />
+
+  Find employees earning maximum salary in the company.
+<img width="643" height="136" alt="image" src="https://github.com/user-attachments/assets/f1b606c3-ad22-4cac-a461-62de5f8ae1a5" />
+
+  Display employees who earn more than their department’s average salary.
+<img width="642" height="387" alt="image" src="https://github.com/user-attachments/assets/82493783-c4df-40a8-8595-5cb9ccfc9076" />
+
+
+  
+  
 
 
 
