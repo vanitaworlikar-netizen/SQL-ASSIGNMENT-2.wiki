@@ -23,6 +23,30 @@
 <img width="644" height="387" alt="image" src="https://github.com/user-attachments/assets/d8de19ca-679b-414c-8918-8e21fc985917" />
 
     Display employees with rounded salary to nearest hundred.
+<img width="643" height="389" alt="image" src="https://github.com/user-attachments/assets/653cd332-4b8d-4cad-9054-6fdbe1d9b160" />
+
+   Show employee details along with experience in years.
+<img width="641" height="388" alt="image" src="https://github.com/user-attachments/assets/537af39b-c477-4bd1-a2e4-b8977a6f6957" />
+
+  Find the number of employees in each department.
+<img width="643" height="389" alt="image" src="https://github.com/user-attachments/assets/87dbc5b0-b41e-478e-ba30-9584baef7631" />
+
+  Display department-wise average salary.
+<img width="641" height="387" alt="image" src="https://github.com/user-attachments/assets/49943e4a-c0d8-4a24-8c49-6d0887987e99" />
+
+  Show maximum salary in each department.
+<img width="641" height="394" alt="image" src="https://github.com/user-attachments/assets/282e3f81-6793-4d56-9d9f-cafa03494f6a" />
+
+  Find departments having more than 5 employees.
+<img width="644" height="189" alt="image" src="https://github.com/user-attachments/assets/b7370286-e0bb-43dc-89cf-5b9323ec3bcc" />
+
+  Display department-wise total salary expense.
+<img width="640" height="383" alt="image" src="https://github.com/user-attachments/assets/edb3aa7a-b4d1-4dc9-84b8-fb9df675f7b0" />
+
+  Find job-wise average salary.
+<img width="645" height="386" alt="image" src="https://github.com/user-attachments/assets/9cb446f5-00ef-4b40-9583-9d0b6976ed8d" />
+
+
 
 
 
