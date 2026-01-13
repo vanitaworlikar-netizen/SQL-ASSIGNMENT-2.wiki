@@ -61,8 +61,13 @@
  21.  Display employees who earn more than their department’s average salary.
 <img width="642" height="387" alt="image" src="https://github.com/user-attachments/assets/82493783-c4df-40a8-8595-5cb9ccfc9076" />
 
+22. Find employees working in the same department as Steven King.
 
-  
+23. Display employees who have the same job as employee 102.
+
+24. Find employees whose salary is greater than all employees in department 50.
+
+25. Display employees who earn the second highest salary.
   
 
 
